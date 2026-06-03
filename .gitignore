@@ -1,0 +1,8 @@
+# Игнорируем тяжелые папки с моделями и кэшами
+cache/
+data/clip_text_model.onnx
+data/clip_vision_model.onnx
+data/clip_full_model.onnx
+__pycache__/
+.env
+.venv

@@ -1,0 +1,8 @@
+--find-links https://download.pytorch.org/whl/cpu
+torch
+transformers
+onnx
+onnxscript
+onnxruntime
+numpy
+Pillow
